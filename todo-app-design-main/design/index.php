@@ -68,7 +68,7 @@ $resolt = mysqli_query($conn,$sql);
                                         <a href="/todo-app-design-main/handelers/update-task.php" class="btn btn-info"><i class="fa-solid fa-edit"></i> </a>
                                 </td> -->
                                 <td   class="text-center">
-                                        <a href="/todo-app-design-main/handelers/delete-task.php?id=<?php echo $row['id']; ?>" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i> </a>
+                                        <a href="/handelers/delete-task.php?id=<?php echo $row['id']; ?>" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i> </a>
                               
                                 </td>
                             </tr>
